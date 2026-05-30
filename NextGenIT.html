@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>NextGen IT | Zamonaviy IT xizmatlar</title>
+    <!-- Google Fonts va Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* HEADER */
+        header {
+            background-color: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(2px);
+            background: rgba(255,255,255,0.92);
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 0;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #1e293b;
+            transition: 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #2563eb;
+        }
+
+        .btn-outline {
+            border: 1.5px solid #2563eb;
+            padding: 8px 20px;
+            border-radius: 40px;
+            color: #2563eb;
+            font-weight: 600;
+        }
+
+        .btn-outline:hover {
+            background: #2563eb;
+            color: white;
+        }
+
+        /* HERO */
+        .hero {
+            padding: 80px 0 70px 0;
+            background: linear-gradient(120deg, #ffffff 0%, #f1f5f9 100%);
+        }
+
+        .hero-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 48px;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            background: linear-gradient(to right, #0f172a, #2563eb);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            color: #334155;
+            margin-bottom: 30px;
+            max-width: 90%;
+        }
+
+        .btn-primary {
+            background: #2563eb;
+            color: white;
+            padding: 12px 32px;
+            border-radius: 40px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.2s;
+            box-shadow: 0 4px 10px rgba(37,99,235,0.2);
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        .hero-image {
+            flex: 1;
+            background: url('https://placehold.co/600x400/2563eb/white?text=IT+Solutions') center/cover no-repeat;
+            min-height: 320px;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+            background-image: linear-gradient(135deg, #2563eb30, #7c3aed30), url('https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=600');
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.3rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: #475569;
+            margin-bottom: 56px;
+            font-size: 1.1rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+        }
+
+        .service-card {
+            background: #ffffff;
+            border-radius: 28px;
+            padding: 28px 24px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
+            transition: 0.25s ease;
+            border: 1px solid #eef2ff;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 24px 36px -12px rgba(0,0,0,0.12);
+            border-color: #cbd5e1;
+        }
+
+        .card-img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 24px;
+            margin-bottom: 20px;
+            background-color: #eef2ff;
+        }
+
+        .service-card h3 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: #475569;
+            margin-bottom: 20px;
+        }
+
+        .price {
+            font-weight: 800;
+            color: #2563eb;
+            font-size: 1.3rem;
+        }
+
+        /* Portfolio / Projects bilan rasmlar */
+        .portfolio {
+            background: #f1f5f9;
+            padding: 80px 0;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .portfolio-item {
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            transition: 0.2s;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+        }
+
+        .portfolio-img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .portfolio-item:hover .portfolio-img {
+            transform: scale(1.03);
+        }
+
+        .portfolio-info {
+            padding: 20px;
+        }
+
+        .portfolio-info h4 {
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        /* CTA */
+        .cta {
+            background: linear-gradient(110deg, #0f172a, #1e293b);
+            color: white;
+            padding: 70px 0;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .btn-cta {
+            background: #facc15;
+            color: #0f172a;
+            padding: 14px 38px;
+            border-radius: 40px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 12px;
+        }
+
+        footer {
+            background: white;
+            padding: 40px 0;
+            border-top: 1px solid #e2e8f0;
+            text-align: center;
+            color: #334155;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+            .nav-links {
+                gap: 18px;
+                margin-top: 12px;
+                flex-wrap: wrap;
+            }
+            .hero-grid {
+                flex-direction: column;
+            }
+            .hero-content p {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">⚡ NextGen IT</div>
+            <div class="nav-links">
+                <a href="#">Bosh sahifa</a>
+                <a href="#services">Xizmatlar</a>
+                <a href="#portfolio">Loyihalar</a>
+                <a href="#contact" class="btn-outline">Bog‘lanish</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>IT xizmatlar <br> bilan biznesingizni kuchaytiring</h1>
+                <p>Veb-saytlar, mobil ilovalar, bulutli infratuzilma va sun’iy intellekt — barchasini professional jamoa bilan amalga oshiring.</p>
+                <a href="#services" class="btn-primary">Xizmatlarni ko‘rish →</a>
+            </div>
+            <div class="hero-image"></div>
+        </div>
+    </section>
+
+    <!-- Xizmatlar bo‘limi (rasmlar bilan) -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Bizning IT xizmatlar</h2>
+            <p class="section-sub">Zamonaviy texnologiyalar va eng yaxshi yechimlar</p>
+            <div class="cards-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <img class="card-img" src="https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Web dasturlash">
+                    <h3>Web Development</h3>
+                    <p>Responsive saytlar, React, Vue, Node.js bilan yuqori samarali yechimlar.</p>
+                    <span class="price">$500  </span>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <img class="card-img" src="https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Mobil ilovalar">
+                    <h3>Mobile Apps</h3>
+                    <p>iOS va Android ilovalar, Flutter & React Native, UI/UX mukammal.</p>
+                    <span class="price">$800 </span>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <img class="card-img" src="https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Cloud & DevOps">
+                    <h3>Cloud & DevOps</h3>
+                    <p>AWS, Docker, Kubernetes — infratuzilmani avtomatlashtirish.</p>
+                    <span class="price">$1200 </span>
+                </div>
+                <!-- Service 4 AI qo'shimcha -->
+                <div class="service-card">
+                    <img class="card-img" src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=400" alt="AI yechimlar">
+                    <h3>AI Consulting</h3>
+                    <p>Machine learning modellari, chatbot va ma’lumotlar tahlili.</p>
+                    <span class="price">$1500 </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio loyihalar (rasmlar bilan) -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Eng so‘nggi loyihalar</h2>
+            <p class="section-sub">IT xizmatlarimiz bilan yaratilgan ajoyib yechimlar</p>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img class="portfolio-img" src="https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=600" alt="E-commerce dashboard">
+                    <div class="portfolio-info">
+                        <h4>Online magazin platformasi</h4>
+                        <p>React + Node.js, real vaqtda zakazlar va to‘lov tizimi.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img class="portfolio-img" src="https://images.pexels.com/photos/5473955/pexels-photo-5473955.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mobil ilova UI">
+                    <div class="portfolio-info">
+                        <h4>Fintech mobil ilova</h4>
+                        <p>Flutter orqali banking xizmatlari, xavfsiz autentifikatsiya.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img class="portfolio-img" src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=600" alt="AI tahliliy tizim">
+                    <div class="portfolio-info">
+                        <h4>AI yordamchi tahlil</h4>
+                        <p>Python & ML: mijozlar xatti-harakatini bashorat qilish.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img class="portfolio-img" src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Korporativ sayt">
+                    <div class="portfolio-info">
+                        <h4>Korporativ portal</h4>
+                        <p>CMS bilan boshqariladigan, SEO optimallashtirilgan sayt.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qo‘shimcha rasm va afzalliklar -->
+    <section style="padding: 60px 0; background: white;">
+        <div class="container">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 40px;">
+                <div style="flex:1;">
+                    <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=600" alt="IT jamoa" style="width:100%; border-radius: 28px; box-shadow: 0 12px 24px -12px rgba(0,0,0,0.15);">
+                </div>
+                <div style="flex:1;">
+                    <h2 style="font-size: 2rem; margin-bottom: 20px;">Nega biz?</h2>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 16px; display: flex; gap: 12px;"><i class="fas fa-check-circle" style="color: #2563eb; font-size: 1.5rem;"></i> <span><strong>Tez va sifatli</strong> – 10+ yillik tajriba</span></li>
+                        <li style="margin-bottom: 16px; display: flex; gap: 12px;"><i class="fas fa-headset" style="color: #2563eb; font-size: 1.5rem;"></i> <span><strong>24/7 texnik qo‘llab-quvvatlash</strong></span></li>
+                        <li style="margin-bottom: 16px; display: flex; gap: 12px;"><i class="fas fa-rocket" style="color: #2563eb; font-size: 1.5rem;"></i> <span><strong>Eng yangi texnologiyalar</strong> – AI, Cloud, Web3</span></li>
+                    </ul>
+                    <a href="#contact" class="btn-primary" style="margin-top: 20px;">Taklif olish</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta" id="contact">
+        <div class="container">
+            <h2>Loyihangizni boshlaymizmi?</h2>
+            <p>IT xizmatlar bo‘yicha bepul konsultatsiya oling va biznesingizni yangi bosqichga olib chiqing.</p>
+            <a href="#" class="btn-cta">📞 Bog‘lanish +998 90 123 45 67</a>
+            <p style="margin-top: 24px; font-size: 0.9rem; opacity: 0.8;">Telegram, WhatsApp yoki qo‘ng‘iroq orqali 24/7 murojaat qiling.</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2026 NextGen IT — Zamonaviy IT xizmatlar va veb-ishlanmalar. Barcha huquqlar himoyalangan.</p>
+        <p style="margin-top: 12px;">
+            <i class="fab fa-telegram"></i>  <i class="fab fa-instagram"></i>  <i class="fab fa-linkedin"></i>  <i class="fab fa-github"></i>
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>
